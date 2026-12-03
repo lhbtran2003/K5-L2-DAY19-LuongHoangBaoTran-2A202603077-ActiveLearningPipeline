@@ -1,0 +1,19 @@
+{
+  "settings_version": "0.0.8",
+  "datasets_dir": "D:\\datasets",
+  "weights_dir": "D:\\K5-L2-DAY19-LuongHoangBaoTran-2A202603077-ActiveLearningPipeline\\weights",
+  "runs_dir": "D:\\K5-L2-DAY19-LuongHoangBaoTran-2A202603077-ActiveLearningPipeline\\runs",
+  "uuid": "a8c5a8c0c259f74985e79c48d3f9751b1821a5790c8020a304c386e4f44ffb2d",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "mlflow": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}
